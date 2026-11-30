@@ -108,20 +108,42 @@ export function packShapePayloads(input) {
     embeds.push(embed);
   }
 
-  // Split embeds across webhook messages if > MAX_EMBEDS_PER_MESSAGE.
+  // Discord/Fluxer cap ~6000 chars across *all* embeds in one message — not
+  // per embed. Also respect MAX_EMBEDS_PER_MESSAGE.
   /** @type {object[]} */
   const payloads = [];
-  for (let i = 0; i < embeds.length; i += MAX_EMBEDS_PER_MESSAGE) {
-    const slice = embeds.slice(i, i + MAX_EMBEDS_PER_MESSAGE);
+  /** @type {object[]} */
+  let slice = [];
+  let sliceChars = 0;
+  let messageIndex = 0;
+
+  const flushSlice = () => {
+    if (!slice.length) return;
     /** @type {object} */
     const payload = { username, embeds: slice };
-    if (i > 0) {
+    if (messageIndex > 0) {
       payload.content = truncDescription(
-        `_FloatplaneAPI Watch — continued sanitized sample (${i / MAX_EMBEDS_PER_MESSAGE + 1})_`,
+        `_FloatplaneAPI Watch — continued sanitized sample (${messageIndex + 1})_`,
       );
     }
     payloads.push(payload);
+    messageIndex += 1;
+    slice = [];
+    sliceChars = 0;
+  };
+
+  for (const embed of embeds) {
+    const embedChars = estimateEmbedChars(embed);
+    const wouldExceedEmbeds = slice.length >= MAX_EMBEDS_PER_MESSAGE;
+    const wouldExceedChars =
+      slice.length > 0 && sliceChars + embedChars > MAX_EMBED_TOTAL_CHARS;
+    if (wouldExceedEmbeds || wouldExceedChars) {
+      flushSlice();
+    }
+    slice.push(embed);
+    sliceChars += embedChars;
   }
+  flushSlice();
 
   return { payloads };
 }
