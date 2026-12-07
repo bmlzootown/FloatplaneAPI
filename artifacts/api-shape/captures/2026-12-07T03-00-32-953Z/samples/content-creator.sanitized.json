@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "toolId": "fp-api-shape-canary",
+  "toolVersion": "3.2.0",
+  "endpointId": "content-creator",
+  "label": "sanitized-response-sample",
+  "captureId": "2026-12-07T03-00-32-953Z",
+  "warning": "Sanitized live body for alerts/review — not a raw dump. No tokens/PII. Field-tree remains authoritative for drift.",
+  "body": [
+    {
+      "id": "yYNwzmgDXi",
+      "guid": "yYNwzmgDXi",
+      "title": "What does Nvidia Want?",
+      "text": "<p>Given how fast this whole situation is moving we expect that this might age VERY poorly. But hey, you miss 100 percent of the shots you don’t take. 🤷 Beep Beep, Vroom Vroom. Nvidia make the AI bubble go boom.</p><p><br /></p><p>Leave a reply with your requests for future episodes.</p><p><br /></p><p>► SHOP OUR PRODUCTS: <a href=\"https://lttstore.com\">https://lttstore.com</a></p><p>► GET A VPN: <a href=\"https://www.piavpn.com/TechQuickie\">https://www.piavpn.com/TechQuickie</a></p><p>► GET EXCLUSIVE CONTENT ON FLOATPLANE: <a href=\"https://lmg.gg/lttfloatplane\">https://lmg.gg/lttfloatplane</a></p><p>► SPONSORS, AFFILIATES, AND PARTNERS: <a href=\"https://lmg.gg/partners\">https://lmg.gg/partners</a></p>",
+      "textMarkdown": "Given how fast this whole situation is moving we expect that this might age VERY poorly. But hey, you miss 100 percent of the shots you don’t take. 🤷 Beep Beep, Vroom Vroom. Nvidia make the AI bubble go boom.\n\n  \nLeave a reply with your requests for future episodes.\n\n  \n► SHOP OUR PRODUCTS: <https://lttstore.com>\n\n► GET A VPN: <https://www.piavpn.com/TechQuickie>\n\n► GET EXCLUSIVE CONTENT ON FLOATPLANE: <https://lmg.gg/lttfloatplane>\n\n► SPONSORS, AFFILIATES, AND PARTNERS: <https://lmg.gg/partners>",
+      "type": "blogPost",
+      "tags": [],
+      "releaseDate": "2026-12-05T18:16:00.038Z",
+      "likes": 106,
+      "dislikes": 0,
+      "score": 106,
+      "comments": 13,
+      "isAccessible": true,
+      "metadata": {
+        "hasVideo": true,
+        "videoCount": 1,
+        "videoDuration": 499,
+        "hasAudio": false,
+        "audioCount": 0,
+        "audioDuration": 0,
+        "hasPicture": false,
+        "pictureCount": 0,
+        "isFeatured": false,
+        "displayDuration": 499
+      },
+      "selfUserInteraction": null,
+      "thumbnail": {
+        "width": 1920,
+        "height": 1080,
+        "path": "https://pbs.floatplane.com/video_thumbnails/yYNwzmgDXi/906809055702411_1796433282294.jpeg",
+        "childImages": [
+          {
+            "width": 400,
+            "height": 225,
+            "path": "https://pbs.floatplane.com/video_thumbnails/yYNwzmgDXi/906809055702411_1796433282294_400x225.jpeg"
+          },
+          {
+            "width": 1200,
+            "height": 675,
+            "path": "https://pbs.floatplane.com/video_thumbnails/yYNwzmgDXi/906809055702411_1796433282294_1200x675.jpeg"
+          },
+          {
+            "width": 1920,
+            "height": 1080,
+            "path": "https://pbs.floatplane.com/video_thumbnails/yYNwzmgDXi/906809055702411_1796433282294_1920x1080.jpeg"
+          }
+        ]
+      },
+      "creator": {
+        "id": "59f94c0bdd241b70349eb72b",
+        "title": "LinusTechTips",
+        "urlname": "linustechtips",
+        "description": "We make entertaining videos about technology, including tech reviews, showcases, and other content.",
+        "about": "# We're LinusTechTips\nWe make videos and stuff, cool eh?",
+        "icon": {
+          "width": 600,
+          "height": 600,
+          "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205.jpeg",
+          "childImages": [
+            {
+              "width": 250,
+              "height": 250,
+              "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_250x250.jpeg"
+            },
+            {
+              "width": 100,
+              "height": 100,
+              "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_100x100.jpeg"
+            }
+          ]
+        },
+        "category": {
+          "id": "59f94c0bdd241b70349eb727",
+          "title": "Technology"
+        },
+        "channels": [
+          "63fe42c309e691e4e36de93d",
+          "6413534d88c13c181c3e2809",
+          "64135da7ce81077a8480c679",
+          "64135e27c773b27ff22c97eb"
+        ]
+      },
+      "channel": {
+        "id": "64135e27c773b27ff22c97eb",
+        "title": "Techquickie",
+        "urlname": "techquickie",
+        "about": "Ever wanted to learn more about your favorite gadgets or a trending topic in tech? \n\nWith a mix of humor, cynicism, and insight, Techquickie brings you the answers to all your tech questions every Tuesday and Friday.",
+        "icon": {
+          "width": 88,
+          "height": 88,
+          "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/64135e27c773b27ff22c97eb/666841640245092_1678990909616.jpeg",
+          "childImages": []
+        }
+      }
+    }
+  ]
+}
