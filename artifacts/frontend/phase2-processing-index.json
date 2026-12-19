@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "orchestratorId": "phase2.3-frontend-evidence-orchestrate",
   "orchestratorVersion": "2.3.1",
-  "updatedAt": "2026-12-10T18:00:45.861Z",
+  "updatedAt": "2026-12-19T00:00:44.595Z",
   "note": "Phase 2 processing index only. Does not alter Phase 1 LKG meaning (state/last-known-frontend.json).",
   "observations": [
     {
@@ -58,6 +58,15 @@
       "extractStatus": "complete",
       "comparisonStatus": "complete",
       "processingPath": "artifacts/frontend/4.6.1-397-59210dc/613dda06d36088db84e97fd6ac271116bd1ca32473c936a762b0429f10db5195/phase2/processing.json"
+    },
+    {
+      "observationId": "684001dce1fc4036dc6c8bd65c6073eacbb5774dc68a1e75e16bfdef36f22fa1",
+      "buildId": "4.6.2-399-d65c044",
+      "previousObservationId": "613dda06d36088db84e97fd6ac271116bd1ca32473c936a762b0429f10db5195",
+      "existence": "exists",
+      "extractStatus": "complete",
+      "comparisonStatus": "complete",
+      "processingPath": "artifacts/frontend/4.6.2-399-d65c044/684001dce1fc4036dc6c8bd65c6073eacbb5774dc68a1e75e16bfdef36f22fa1/phase2/processing.json"
     }
   ]
 }

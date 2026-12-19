@@ -1,0 +1,1 @@
+import{n as e,t}from"./bgSgC5OP.js";import{n,r,v as i}from"./C0OlDgW_.js";import{t as a}from"./DYqp7bR2.js";import{t as o}from"./dgkpLI9J.js";e();var s=t(),c=i(()=>n(`Originals`)((0,s.jsx)(r,{children:(0,s.jsx)(a,{pageTitle:`Originals`,filterCategories:o})})));export{c as default};
