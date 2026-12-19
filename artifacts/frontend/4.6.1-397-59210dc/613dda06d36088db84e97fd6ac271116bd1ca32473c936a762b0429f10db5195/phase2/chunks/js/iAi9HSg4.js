@@ -1,0 +1,1 @@
+import{n as e,t}from"./bgSgC5OP.js";import{g as n}from"./Ckq6MEmh.js";import{n as r,r as i,v as a}from"./DhmHaHGH.js";import{t as o}from"./BDLquCD2.js";e();var s=t(),c=a(()=>{let e=n.pagesConfigs.creatorList?.title||`Browse Creators`;return r(e)((0,s.jsx)(i,{children:(0,s.jsx)(o,{pageTitle:e,showSearchBar:!0})}))});export{c as default};

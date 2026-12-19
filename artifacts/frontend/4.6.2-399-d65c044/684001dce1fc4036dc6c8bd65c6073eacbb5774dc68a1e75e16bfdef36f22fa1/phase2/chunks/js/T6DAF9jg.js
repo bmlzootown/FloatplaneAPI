@@ -1,0 +1,1 @@
+import{c as e,n as t}from"./bgSgC5OP.js";import{ut as n}from"./CasIOVh-.js";var r=e(t(),1),i=r.createContext(void 0);function a(e){let t=r.useContext(i);if(t===void 0&&!e)throw Error(n(69));return t}export{a as t};

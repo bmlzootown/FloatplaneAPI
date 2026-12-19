@@ -1,0 +1,1 @@
+import{s as e}from"./DdoPPeTU.js";var t=()=>e();export{t};

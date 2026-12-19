@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "orchestratorId": "phase2.3-frontend-evidence-orchestrate",
+  "orchestratorVersion": "2.3.1",
+  "observationId": "684001dce1fc4036dc6c8bd65c6073eacbb5774dc68a1e75e16bfdef36f22fa1",
+  "buildId": "4.6.2-399-d65c044",
+  "previousObservationId": "613dda06d36088db84e97fd6ac271116bd1ca32473c936a762b0429f10db5195",
+  "existence": "exists",
+  "extract": {
+    "status": "complete",
+    "closureStatus": "complete_with_external_rejects",
+    "extractedAt": "2026-12-19T00:00:44.595Z",
+    "error": null,
+    "refuseRemoval": false
+  },
+  "comparison": {
+    "status": "complete",
+    "fromObservationId": "613dda06d36088db84e97fd6ac271116bd1ca32473c936a762b0429f10db5195",
+    "comparisonStatus": "complete",
+    "diffRelPath": "phase2/diffs/613dda06d36088db84e97fd6ac271116bd1ca32473c936a762b0429f10db5195",
+    "comparedAt": "2026-12-19T00:00:44.595Z",
+    "error": null,
+    "summaryCounts": {
+      "structured_operation_added": 0,
+      "structured_operation_disappeared": 0,
+      "method_set_changed": 0,
+      "request_construction_changed": 0,
+      "auth_evidence_changed": 0,
+      "response_mapper_changed": 0,
+      "realtime_evidence_changed": 0,
+      "weak_reference_added": 0,
+      "weak_reference_disappeared": 0,
+      "provenance_moved": 322,
+      "byCategory": {
+        "structured_operation_added": 0,
+        "structured_operation_disappeared": 0,
+        "method_set_changed": 0,
+        "request_construction_changed": 0,
+        "auth_evidence_changed": 0,
+        "response_mapper_changed": 0,
+        "realtime_evidence_changed": 0,
+        "weak_reference_added": 0,
+        "weak_reference_disappeared": 0,
+        "provenance_moved": 322
+      },
+      "atomic": {
+        "structured_operation_added": 0,
+        "structured_operation_disappeared": 0,
+        "method_set_changed": 0,
+        "request_construction_changed": 0,
+        "auth_evidence_changed": 0,
+        "response_mapper_changed": 0,
+        "realtime_evidence_changed": 0,
+        "weak_reference_added": 0,
+        "weak_reference_disappeared": 0,
+        "provenance_moved": 322
+      },
+      "derived": {
+        "structured_operation_added": 0,
+        "structured_operation_disappeared": 0,
+        "method_set_changed": 0,
+        "request_construction_changed": 0,
+        "auth_evidence_changed": 0,
+        "response_mapper_changed": 0,
+        "realtime_evidence_changed": 0,
+        "weak_reference_added": 0,
+        "weak_reference_disappeared": 0,
+        "provenance_moved": 0
+      },
+      "totalAtomic": 322,
+      "totalDerived": 0,
+      "total": 322,
+      "suppressedTotal": 0,
+      "suppressedByCategory": {},
+      "note": "method_set_changed is derived/grouped over atomic structured_operation add/disappear on the same path. Reviewers should not treat derived + atomic as independent API changes. Suppressed conclusions are excluded from totals and listed in suppressedChanges."
+    }
+  },
+  "updatedAt": "2026-12-19T00:00:44.595Z"
+}
