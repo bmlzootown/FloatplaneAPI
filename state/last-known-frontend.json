@@ -1,28 +1,28 @@
 {
   "schemaVersion": 2,
-  "observationId": "613dda06d36088db84e97fd6ac271116bd1ca32473c936a762b0429f10db5195",
-  "previousObservationId": "84e19898181a64f8e14768dcb39eb5d1ec15f1f9c3a736b157c0e6c76759c32f",
-  "buildId": "4.6.1-397-59210dc",
+  "observationId": "684001dce1fc4036dc6c8bd65c6073eacbb5774dc68a1e75e16bfdef36f22fa1",
+  "previousObservationId": "613dda06d36088db84e97fd6ac271116bd1ca32473c936a762b0429f10db5195",
+  "buildId": "4.6.2-399-d65c044",
   "layout": "vite-user",
-  "baseUrl": "https://frontend.floatplane.com/user/4.6.1-397-59210dc/",
+  "baseUrl": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/",
   "homepageUrl": "https://www.floatplane.com/",
   "discoveryMethod": "homepage-html-asset-urls",
-  "observedAt": "2026-12-10T18:00:45.552Z",
+  "observedAt": "2026-12-19T00:00:44.251Z",
   "artifacts": [
     {
-      "path": "js/index-DJpa0y_x.js",
-      "url": "https://frontend.floatplane.com/user/4.6.1-397-59210dc/js/index-DJpa0y_x.js",
-      "sha256": "36a05fb95069a120772b4c2a486f84e72e10058ded5e474b7e4fa233e6b08b4a",
+      "path": "js/index-DvLTT5fp.js",
+      "url": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/index-DvLTT5fp.js",
+      "sha256": "b38ff05339d431f09ce74fbe45cf75422c528ce5fb058c142b4613a9e6b6c16b",
       "bytes": 245902,
       "contentType": "application/javascript"
     },
     {
       "path": "manifest.floatplane.webmanifest",
-      "url": "https://frontend.floatplane.com/user/4.6.1-397-59210dc/manifest.floatplane.webmanifest",
+      "url": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/manifest.floatplane.webmanifest",
       "sha256": "1e1d685d4e90d1a013ff263615358d9049186525033d4737bb5cdcc4b382b21a",
       "bytes": 996,
       "contentType": "application/manifest+json"
     }
   ],
-  "artifactDir": "artifacts/frontend/4.6.1-397-59210dc/613dda06d36088db84e97fd6ac271116bd1ca32473c936a762b0429f10db5195"
+  "artifactDir": "artifacts/frontend/4.6.2-399-d65c044/684001dce1fc4036dc6c8bd65c6073eacbb5774dc68a1e75e16bfdef36f22fa1"
 }

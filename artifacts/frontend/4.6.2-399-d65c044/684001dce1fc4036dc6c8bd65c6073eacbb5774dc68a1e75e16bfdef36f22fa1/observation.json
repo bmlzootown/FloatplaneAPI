@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 2,
+  "observationId": "684001dce1fc4036dc6c8bd65c6073eacbb5774dc68a1e75e16bfdef36f22fa1",
+  "previousObservationId": "613dda06d36088db84e97fd6ac271116bd1ca32473c936a762b0429f10db5195",
+  "buildId": "4.6.2-399-d65c044",
+  "layout": "vite-user",
+  "baseUrl": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/",
+  "homepageUrl": "https://www.floatplane.com/",
+  "discoveryMethod": "homepage-html-asset-urls",
+  "observedAt": "2026-12-19T00:00:44.251Z",
+  "artifacts": [
+    {
+      "path": "js/index-DvLTT5fp.js",
+      "url": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/index-DvLTT5fp.js",
+      "sha256": "b38ff05339d431f09ce74fbe45cf75422c528ce5fb058c142b4613a9e6b6c16b",
+      "bytes": 245902,
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "manifest.floatplane.webmanifest",
+      "url": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/manifest.floatplane.webmanifest",
+      "sha256": "1e1d685d4e90d1a013ff263615358d9049186525033d4737bb5cdcc4b382b21a",
+      "bytes": 996,
+      "contentType": "application/manifest+json"
+    }
+  ],
+  "artifactDir": "artifacts/frontend/4.6.2-399-d65c044/684001dce1fc4036dc6c8bd65c6073eacbb5774dc68a1e75e16bfdef36f22fa1",
+  "comparison": {
+    "status": "new_build",
+    "changedArtifacts": [
+      {
+        "path": "js/index-DvLTT5fp.js",
+        "previousSha256": null,
+        "currentSha256": "b38ff05339d431f09ce74fbe45cf75422c528ce5fb058c142b4613a9e6b6c16b"
+      },
+      {
+        "path": "manifest.floatplane.webmanifest",
+        "previousSha256": "1e1d685d4e90d1a013ff263615358d9049186525033d4737bb5cdcc4b382b21a",
+        "currentSha256": "1e1d685d4e90d1a013ff263615358d9049186525033d4737bb5cdcc4b382b21a"
+      }
+    ],
+    "removedArtifacts": [
+      "js/index-DJpa0y_x.js"
+    ],
+    "summary": "New frontend build id: 4.6.1-397-59210dc → 4.6.2-399-d65c044"
+  },
+  "evidence": [
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/manifest.floatplane.webmanifest"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/vendor/reflect-metadata.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/index-DvLTT5fp.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/bgSgC5OP.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/CQwnVUCm.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/CfbGZt14.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/Ckq6MEmh.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/BF1aiauu.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/BbfpZ9Tg.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/Btdu3p60.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/BRrrqhQQ.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/C97gH2a-.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/D7k42IL5.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/CuQ-eBOf.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/CAMvmeFy.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/8cFuoOQo.js"
+    },
+    {
+      "kind": "cdn-ref",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/CyrVcuy4.js"
+    },
+    {
+      "kind": "script-src",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/vendor/reflect-metadata.js"
+    },
+    {
+      "kind": "module-script-src",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/js/index-DvLTT5fp.js"
+    },
+    {
+      "kind": "manifest-href",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/manifest.floatplane.webmanifest"
+    },
+    {
+      "kind": "manifest-href",
+      "value": "https://frontend.floatplane.com/user/4.6.2-399-d65c044/manifest.floatplane.webmanifest"
+    }
+  ],
+  "discoveryHomepageSha256": "111a1abbadacad60af3adb96e886293d123cee818132622ea743e2b2c6ba9818"
+}
