@@ -33,6 +33,8 @@ const DISCORD_ALWAYS_REDACT_KEYS = new Set([
   'paymentcancelled',
   'price',
   'priceyearly',
+  'priceminor',
+  'priceyearlyminor',
   'phone',
   'ssn',
   'ip',
@@ -53,6 +55,8 @@ const SUBSCRIPTION_HINT_KEYS = new Set([
   'paymentcancelled',
   'price',
   'priceyearly',
+  'priceminor',
+  'priceyearlyminor',
   'currency',
 ]);
 

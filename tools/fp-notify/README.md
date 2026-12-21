@@ -27,7 +27,7 @@ Before POSTing to Discord (and on Fluxer when using `--test`), `fp-notify` rewri
 
 - **ids / guids / paths / owner ids** (and bare creator ObjectIds)
 - **user-self** identity (username, displayName, profileImage, …)
-- **subscription** start/end dates, plan prices, bare creator ids
+- **subscription** start/end dates, plan prices (`price`, `priceYearly`, `priceMinor`, `priceYearlyMinor`), bare creator ids
 
 Human titles/types are kept. Live Fluxer production posts stay richer. See `lib/discord-public-sanitize.mjs`.
 

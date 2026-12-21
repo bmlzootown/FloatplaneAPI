@@ -668,8 +668,11 @@ describe('Discord public sanitization', () => {
         title: 'Cool Plan',
         price: '5.00',
         priceYearly: '50.00',
+        priceMinor: 500,
+        priceYearlyMinor: 5000,
         currency: 'USD',
         creator: '686c49c403ee2657d069c916',
+        allowPromotionCodes: true,
       },
     };
     const cleaned = sanitizeValueForDiscordPublic(sub);
@@ -679,8 +682,11 @@ describe('Discord public sanitization', () => {
     assert.equal(cleaned.plan.id, '[redacted-id]');
     assert.equal(cleaned.plan.price, '[redacted]');
     assert.equal(cleaned.plan.priceYearly, '[redacted]');
+    assert.equal(cleaned.plan.priceMinor, '[redacted]');
+    assert.equal(cleaned.plan.priceYearlyMinor, '[redacted]');
     assert.equal(cleaned.plan.creator, '[redacted-id]');
     assert.equal(cleaned.plan.title, 'Cool Plan');
+    assert.equal(cleaned.plan.allowPromotionCodes, true);
   });
 
   it('censors ids, guids, paths, and owners on content samples; keeps titles', () => {
