@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "toolId": "fp-api-shape-canary",
+  "toolVersion": "3.2.0",
+  "endpointId": "content-creator",
+  "label": "sanitized-response-sample",
+  "captureId": "2026-11-30T03-00-48-142Z",
+  "warning": "Sanitized live body for alerts/review — not a raw dump. No tokens/PII. Field-tree remains authoritative for drift.",
+  "body": [
+    {
+      "id": "a062XrZnyZ",
+      "guid": "a062XrZnyZ",
+      "title": "I am One Failure Away From Data Loss - HexOS Buddy Backup",
+      "text": "<p>Correction: At 3:25, the 5700X is already a 65W chip. To save more power you'll need a GE series 35W chip or similar.</p><p><br /></p><p>Linus’ home server has limped along in a sorry state for YEARS now. But with HexOS’ Buddy Backup finally in beta, it’s never been easier to start things fresh and keep your data safe!</p><p><br /></p><p>Video recommended in credits: <a href=\"https://www.floatplane.com/post/H5lnUgk0Aj\">https://www.floatplane.com/post/H5lnUgk0Aj</a></p><p><br /></p><p>Check out HexOS here:</p><p><a href=\"https://www.hexos.com/?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=ltt_promo_2026_11&amp;utm_content=linus_tech_tips\">https://www.hexos.com/?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=ltt_promo_2026_11&amp;utm_content=linus_tech_tips</a></p><p><br /></p><p>Purchases made through some store links may provide some compensation to Linus Media Group.</p><p>Affiliate links powered in part by <a href=\"https://affilimate.com/?aid=ghz1izbpb\">https://affilimate.com/?aid=ghz1izbpb</a></p><p>Linus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.</p>",
+      "textMarkdown": "Correction: At 3:25, the 5700X is already a 65W chip. To save more power you'll need a GE series 35W chip or similar.\n\n  \nLinus’ home server has limped along in a sorry state for YEARS now. But with HexOS’ Buddy Backup finally in beta, it’s never been easier to start things fresh and keep your data safe!\n\n  \nVideo recommended in credits: <https://www.floatplane.com/post/H5lnUgk0Aj>\n\n  \nCheck out HexOS here:\n\n<https://www.hexos.com/?utm%5Fsource=youtube&utm%5Fmedium=video&utm%5Fcampaign=ltt%5Fpromo%5F2026%5F11&utm%5Fcontent=linus%5Ftech%5Ftips>\n\n  \nPurchases made through some store links may provide some compensation to Linus Media Group.\n\nAffiliate links powered in part by <https://affilimate.com/?aid=ghz1izbpb>\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.",
+      "type": "blogPost",
+      "tags": [],
+      "releaseDate": "2026-11-29T16:57:00.044Z",
+      "likes": 143,
+      "dislikes": 2,
+      "score": 141,
+      "comments": 32,
+      "isAccessible": true,
+      "metadata": {
+        "hasVideo": true,
+        "videoCount": 1,
+        "videoDuration": 1292,
+        "hasAudio": false,
+        "audioCount": 0,
+        "audioDuration": 0,
+        "hasPicture": false,
+        "pictureCount": 0,
+        "isFeatured": false,
+        "displayDuration": 1292
+      },
+      "selfUserInteraction": null,
+      "thumbnail": {
+        "width": 1920,
+        "height": 1080,
+        "path": "https://pbs.floatplane.com/video_thumbnails/a062XrZnyZ/243271952938732_1795890326209.jpeg",
+        "childImages": [
+          {
+            "width": 400,
+            "height": 225,
+            "path": "https://pbs.floatplane.com/video_thumbnails/a062XrZnyZ/243271952938732_1795890326209_400x225.jpeg"
+          },
+          {
+            "width": 1200,
+            "height": 675,
+            "path": "https://pbs.floatplane.com/video_thumbnails/a062XrZnyZ/243271952938732_1795890326209_1200x675.jpeg"
+          },
+          {
+            "width": 1920,
+            "height": 1080,
+            "path": "https://pbs.floatplane.com/video_thumbnails/a062XrZnyZ/243271952938732_1795890326209_1920x1080.jpeg"
+          }
+        ]
+      },
+      "creator": {
+        "id": "59f94c0bdd241b70349eb72b",
+        "title": "LinusTechTips",
+        "urlname": "linustechtips",
+        "description": "We make entertaining videos about technology, including tech reviews, showcases, and other content.",
+        "about": "# We're LinusTechTips\nWe make videos and stuff, cool eh?",
+        "icon": {
+          "width": 600,
+          "height": 600,
+          "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205.jpeg",
+          "childImages": [
+            {
+              "width": 250,
+              "height": 250,
+              "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_250x250.jpeg"
+            },
+            {
+              "width": 100,
+              "height": 100,
+              "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_100x100.jpeg"
+            }
+          ]
+        },
+        "category": {
+          "id": "59f94c0bdd241b70349eb727",
+          "title": "Technology"
+        },
+        "channels": [
+          "63fe42c309e691e4e36de93d",
+          "6413534d88c13c181c3e2809",
+          "64135da7ce81077a8480c679",
+          "64135e27c773b27ff22c97eb"
+        ]
+      },
+      "channel": {
+        "id": "63fe42c309e691e4e36de93d",
+        "title": "Linus Tech Tips",
+        "urlname": "main",
+        "about": "# We're LinusTechTips\nWe make videos and stuff, cool eh?",
+        "icon": {
+          "width": 600,
+          "height": 600,
+          "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205.jpeg",
+          "childImages": [
+            {
+              "width": 250,
+              "height": 250,
+              "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_250x250.jpeg"
+            },
+            {
+              "width": 100,
+              "height": 100,
+              "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_100x100.jpeg"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
