@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 1,
+  "toolId": "fp-api-shape-canary",
+  "toolVersion": "3.2.0",
+  "endpointId": "content-post",
+  "label": "sanitized-response-sample",
+  "captureId": "2026-11-30T03-00-48-142Z",
+  "warning": "Sanitized live body for alerts/review — not a raw dump. No tokens/PII. Field-tree remains authoritative for drift.",
+  "body": {
+    "id": "a062XrZnyZ",
+    "guid": "a062XrZnyZ",
+    "title": "I am One Failure Away From Data Loss - HexOS Buddy Backup",
+    "text": "<p>Correction: At 3:25, the 5700X is already a 65W chip. To save more power you'll need a GE series 35W chip or similar.</p><p><br /></p><p>Linus’ home server has limped along in a sorry state for YEARS now. But with HexOS’ Buddy Backup finally in beta, it’s never been easier to start things fresh and keep your data safe!</p><p><br /></p><p>Video recommended in credits: <a href=\"https://www.floatplane.com/post/H5lnUgk0Aj\">https://www.floatplane.com/post/H5lnUgk0Aj</a></p><p><br /></p><p>Check out HexOS here:</p><p><a href=\"https://www.hexos.com/?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=ltt_promo_2026_11&amp;utm_content=linus_tech_tips\">https://www.hexos.com/?utm_source=youtube&amp;utm_medium=video&amp;utm_campaign=ltt_promo_2026_11&amp;utm_content=linus_tech_tips</a></p><p><br /></p><p>Purchases made through some store links may provide some compensation to Linus Media Group.</p><p>Affiliate links powered in part by <a href=\"https://affilimate.com/?aid=ghz1izbpb\">https://affilimate.com/?aid=ghz1izbpb</a></p><p>Linus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.</p>",
+    "textMarkdown": "Correction: At 3:25, the 5700X is already a 65W chip. To save more power you'll need a GE series 35W chip or similar.\n\n  \nLinus’ home server has limped along in a sorry state for YEARS now. But with HexOS’ Buddy Backup finally in beta, it’s never been easier to start things fresh and keep your data safe!\n\n  \nVideo recommended in credits: <https://www.floatplane.com/post/H5lnUgk0Aj>\n\n  \nCheck out HexOS here:\n\n<https://www.hexos.com/?utm%5Fsource=youtube&utm%5Fmedium=video&utm%5Fcampaign=ltt%5Fpromo%5F2026%5F11&utm%5Fcontent=linus%5Ftech%5Ftips>\n\n  \nPurchases made through some store links may provide some compensation to Linus Media Group.\n\nAffiliate links powered in part by <https://affilimate.com/?aid=ghz1izbpb>\n\nLinus Sebastian is an investor in Framework Computer, Inc and HexOS by Eshtek.",
+    "type": "blogPost",
+    "channel": {
+      "id": "63fe42c309e691e4e36de93d",
+      "creator": "59f94c0bdd241b70349eb72b",
+      "title": "Linus Tech Tips",
+      "urlname": "main",
+      "about": "# We're LinusTechTips\nWe make videos and stuff, cool eh?",
+      "order": 0,
+      "cover": null,
+      "card": null,
+      "icon": {
+        "width": 600,
+        "height": 600,
+        "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205.jpeg",
+        "childImages": [
+          {
+            "width": 250,
+            "height": 250,
+            "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_250x250.jpeg"
+          },
+          {
+            "width": 100,
+            "height": 100,
+            "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_100x100.jpeg"
+          }
+        ]
+      }
+    },
+    "tags": [],
+    "attachmentOrder": [
+      "bDUJRJ9ZHg"
+    ],
+    "releaseDate": "2026-11-29T16:57:00.044Z",
+    "likes": 143,
+    "dislikes": 2,
+    "score": 141,
+    "comments": 32,
+    "creator": {
+      "id": "59f94c0bdd241b70349eb72b",
+      "title": "LinusTechTips",
+      "urlname": "linustechtips",
+      "description": "We make entertaining videos about technology, including tech reviews, showcases, and other content.",
+      "about": "# We're LinusTechTips\nWe make videos and stuff, cool eh?",
+      "icon": {
+        "width": 600,
+        "height": 600,
+        "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205.jpeg",
+        "childImages": [
+          {
+            "width": 250,
+            "height": 250,
+            "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_250x250.jpeg"
+          },
+          {
+            "width": 100,
+            "height": 100,
+            "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_100x100.jpeg"
+          }
+        ]
+      }
+    },
+    "wasReleasedSilently": false,
+    "metadata": {
+      "hasVideo": true,
+      "videoCount": 1,
+      "videoDuration": 1292,
+      "hasAudio": false,
+      "audioCount": 0,
+      "audioDuration": 0,
+      "hasPicture": false,
+      "pictureCount": 0,
+      "isFeatured": false,
+      "displayDuration": 1292
+    },
+    "selfUserInteraction": null,
+    "thumbnail": {
+      "width": 1920,
+      "height": 1080,
+      "path": "https://pbs.floatplane.com/video_thumbnails/a062XrZnyZ/243271952938732_1795890326209.jpeg",
+      "childImages": [
+        {
+          "width": 400,
+          "height": 225,
+          "path": "https://pbs.floatplane.com/video_thumbnails/a062XrZnyZ/243271952938732_1795890326209_400x225.jpeg"
+        },
+        {
+          "width": 1200,
+          "height": 675,
+          "path": "https://pbs.floatplane.com/video_thumbnails/a062XrZnyZ/243271952938732_1795890326209_1200x675.jpeg"
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "path": "https://pbs.floatplane.com/video_thumbnails/a062XrZnyZ/243271952938732_1795890326209_1920x1080.jpeg"
+        }
+      ]
+    },
+    "isAccessible": true,
+    "userInteraction": [],
+    "videoAttachments": [
+      {
+        "id": "bDUJRJ9ZHg",
+        "guid": "bDUJRJ9ZHg",
+        "title": "I am One Failure Away From Data Loss - HexOS Buddy Backup",
+        "type": "video",
+        "description": "",
+        "releaseDate": null,
+        "duration": 1292,
+        "creator": "59f94c0bdd241b70349eb72b",
+        "likes": 0,
+        "dislikes": 0,
+        "score": 0,
+        "isProcessing": false,
+        "primaryBlogPost": "a062XrZnyZ",
+        "levels": [
+          {
+            "name": "360",
+            "width": 640,
+            "height": 360,
+            "label": "360p",
+            "order": 0
+          },
+          {
+            "name": "480",
+            "width": 854,
+            "height": 480,
+            "label": "480p",
+            "order": 1
+          },
+          {
+            "name": "720",
+            "width": 1280,
+            "height": 720,
+            "label": "720p",
+            "order": 2
+          },
+          {
+            "name": "1080",
+            "width": 1920,
+            "height": 1080,
+            "label": "1080p",
+            "order": 4
+          }
+        ],
+        "textTracks": [
+          {
+            "id": "6b0b1d14c106568117d4770b",
+            "src": "https://941d59f1900d0a09025413971374845d.r2.cloudflarestorage.com/prod-texttrack/text_tracks/bDUJRJ9ZHg/114772629370683_1795891821719.vtt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=848bccaff51d5141475de2d2a180f979%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T030048Z&X-Amz-Expires=900&X-Amz-Signature=d6b4e706dad759b0473a012aab75f6bb6dfddbc01e8e9be8aa8987769c37e583&X-Amz-SignedHeaders=host&response-expires=Mon%2C%2030%20Nov%202026%2003%3A15%3A48%20GMT&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+            "kind": "captions",
+            "language": "en",
+            "generated": true,
+            "processing": false
+          }
+        ],
+        "selfUserInteraction": null,
+        "thumbnail": {
+          "width": 1920,
+          "height": 1080,
+          "path": "https://pbs.floatplane.com/content_thumbnails/bDUJRJ9ZHg/476812737944584_1795890498239.jpeg",
+          "childImages": [
+            {
+              "width": 1200,
+              "height": 675,
+              "path": "https://pbs.floatplane.com/content_thumbnails/bDUJRJ9ZHg/476812737944584_1795890498239_1200x675.jpeg"
+            },
+            {
+              "width": 400,
+              "height": 225,
+              "path": "https://pbs.floatplane.com/content_thumbnails/bDUJRJ9ZHg/476812737944584_1795890498239_400x225.jpeg"
+            },
+            {
+              "width": 1920,
+              "height": 1080,
+              "path": "https://pbs.floatplane.com/content_thumbnails/bDUJRJ9ZHg/476812737944584_1795890498239_1920x1080.jpeg"
+            }
+          ]
+        },
+        "isAccessible": true,
+        "blogPosts": [
+          "a062XrZnyZ"
+        ],
+        "timelineSprite": {
+          "width": 5440,
+          "height": 1710,
+          "path": "https://pbs.floatplane.com/timeline_sprite/bDUJRJ9ZHg/998995219060956_1795890992599.jpeg",
+          "childImages": []
+        }
+      }
+    ],
+    "audioAttachments": [],
+    "pictureAttachments": []
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "toolId": "fp-api-shape-canary",
+  "toolVersion": "3.2.0",
+  "endpointId": "content-post",
+  "label": "sanitized-response-sample",
+  "captureId": "2026-12-07T03-00-32-953Z",
+  "warning": "Sanitized live body for alerts/review — not a raw dump. No tokens/PII. Field-tree remains authoritative for drift.",
+  "body": {
+    "id": "yYNwzmgDXi",
+    "guid": "yYNwzmgDXi",
+    "title": "What does Nvidia Want?",
+    "text": "<p>Given how fast this whole situation is moving we expect that this might age VERY poorly. But hey, you miss 100 percent of the shots you don’t take. 🤷 Beep Beep, Vroom Vroom. Nvidia make the AI bubble go boom.</p><p><br /></p><p>Leave a reply with your requests for future episodes.</p><p><br /></p><p>► SHOP OUR PRODUCTS: <a href=\"https://lttstore.com\">https://lttstore.com</a></p><p>► GET A VPN: <a href=\"https://www.piavpn.com/TechQuickie\">https://www.piavpn.com/TechQuickie</a></p><p>► GET EXCLUSIVE CONTENT ON FLOATPLANE: <a href=\"https://lmg.gg/lttfloatplane\">https://lmg.gg/lttfloatplane</a></p><p>► SPONSORS, AFFILIATES, AND PARTNERS: <a href=\"https://lmg.gg/partners\">https://lmg.gg/partners</a></p>",
+    "textMarkdown": "Given how fast this whole situation is moving we expect that this might age VERY poorly. But hey, you miss 100 percent of the shots you don’t take. 🤷 Beep Beep, Vroom Vroom. Nvidia make the AI bubble go boom.\n\n  \nLeave a reply with your requests for future episodes.\n\n  \n► SHOP OUR PRODUCTS: <https://lttstore.com>\n\n► GET A VPN: <https://www.piavpn.com/TechQuickie>\n\n► GET EXCLUSIVE CONTENT ON FLOATPLANE: <https://lmg.gg/lttfloatplane>\n\n► SPONSORS, AFFILIATES, AND PARTNERS: <https://lmg.gg/partners>",
+    "type": "blogPost",
+    "channel": {
+      "id": "64135e27c773b27ff22c97eb",
+      "creator": "59f94c0bdd241b70349eb72b",
+      "title": "Techquickie",
+      "urlname": "techquickie",
+      "about": "Ever wanted to learn more about your favorite gadgets or a trending topic in tech? \n\nWith a mix of humor, cynicism, and insight, Techquickie brings you the answers to all your tech questions every Tuesday and Friday.",
+      "order": 3,
+      "cover": null,
+      "card": null,
+      "icon": {
+        "width": 88,
+        "height": 88,
+        "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/64135e27c773b27ff22c97eb/666841640245092_1678990909616.jpeg",
+        "childImages": []
+      }
+    },
+    "tags": [],
+    "attachmentOrder": [
+      "P6QUDqyzaK"
+    ],
+    "releaseDate": "2026-12-05T18:16:00.038Z",
+    "likes": 106,
+    "dislikes": 0,
+    "score": 106,
+    "comments": 13,
+    "creator": {
+      "id": "59f94c0bdd241b70349eb72b",
+      "title": "LinusTechTips",
+      "urlname": "linustechtips",
+      "description": "We make entertaining videos about technology, including tech reviews, showcases, and other content.",
+      "about": "# We're LinusTechTips\nWe make videos and stuff, cool eh?",
+      "icon": {
+        "width": 600,
+        "height": 600,
+        "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205.jpeg",
+        "childImages": [
+          {
+            "width": 250,
+            "height": 250,
+            "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_250x250.jpeg"
+          },
+          {
+            "width": 100,
+            "height": 100,
+            "path": "https://pbs.floatplane.com/creator_icons/59f94c0bdd241b70349eb72b/770551996990709_1551249357205_100x100.jpeg"
+          }
+        ]
+      }
+    },
+    "wasReleasedSilently": false,
+    "metadata": {
+      "hasVideo": true,
+      "videoCount": 1,
+      "videoDuration": 499,
+      "hasAudio": false,
+      "audioCount": 0,
+      "audioDuration": 0,
+      "hasPicture": false,
+      "pictureCount": 0,
+      "isFeatured": false,
+      "displayDuration": 499
+    },
+    "selfUserInteraction": null,
+    "thumbnail": {
+      "width": 1920,
+      "height": 1080,
+      "path": "https://pbs.floatplane.com/video_thumbnails/yYNwzmgDXi/906809055702411_1796433282294.jpeg",
+      "childImages": [
+        {
+          "width": 400,
+          "height": 225,
+          "path": "https://pbs.floatplane.com/video_thumbnails/yYNwzmgDXi/906809055702411_1796433282294_400x225.jpeg"
+        },
+        {
+          "width": 1200,
+          "height": 675,
+          "path": "https://pbs.floatplane.com/video_thumbnails/yYNwzmgDXi/906809055702411_1796433282294_1200x675.jpeg"
+        },
+        {
+          "width": 1920,
+          "height": 1080,
+          "path": "https://pbs.floatplane.com/video_thumbnails/yYNwzmgDXi/906809055702411_1796433282294_1920x1080.jpeg"
+        }
+      ]
+    },
+    "isAccessible": true,
+    "userInteraction": [],
+    "videoAttachments": [
+      {
+        "id": "P6QUDqyzaK",
+        "guid": "P6QUDqyzaK",
+        "title": "What does Nvidia Want?",
+        "type": "video",
+        "description": "",
+        "releaseDate": null,
+        "duration": 499,
+        "creator": "59f94c0bdd241b70349eb72b",
+        "likes": 0,
+        "dislikes": 0,
+        "score": 0,
+        "isProcessing": false,
+        "primaryBlogPost": "yYNwzmgDXi",
+        "levels": [
+          {
+            "name": "360",
+            "width": 640,
+            "height": 360,
+            "label": "360p",
+            "order": 0
+          },
+          {
+            "name": "480",
+            "width": 854,
+            "height": 480,
+            "label": "480p",
+            "order": 1
+          },
+          {
+            "name": "720",
+            "width": 1280,
+            "height": 720,
+            "label": "720p",
+            "order": 2
+          },
+          {
+            "name": "1080",
+            "width": 1920,
+            "height": 1080,
+            "label": "1080p",
+            "order": 4
+          }
+        ],
+        "textTracks": [
+          {
+            "id": "6b13659e6b493638da2cf42f",
+            "src": "https://941d59f1900d0a09025413971374845d.r2.cloudflarestorage.com/prod-texttrack/text_tracks/P6QUDqyzaK/166824134211623_1796433800717.vtt?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=848bccaff51d5141475de2d2a180f979%2F20261207%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261207T030033Z&X-Amz-Expires=900&X-Amz-Signature=1fea293120d48f75ae1ae259e94752cfd967a6b49605ac46aac87be488fdeb0a&X-Amz-SignedHeaders=host&response-expires=Mon%2C%2007%20Dec%202026%2003%3A15%3A33%20GMT&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+            "kind": "captions",
+            "language": "en",
+            "generated": true,
+            "processing": false
+          }
+        ],
+        "selfUserInteraction": null,
+        "thumbnail": {
+          "width": 1920,
+          "height": 1080,
+          "path": "https://pbs.floatplane.com/content_thumbnails/P6QUDqyzaK/781999272613764_1796433337045.jpeg",
+          "childImages": [
+            {
+              "width": 400,
+              "height": 225,
+              "path": "https://pbs.floatplane.com/content_thumbnails/P6QUDqyzaK/781999272613764_1796433337045_400x225.jpeg"
+            },
+            {
+              "width": 1920,
+              "height": 1080,
+              "path": "https://pbs.floatplane.com/content_thumbnails/P6QUDqyzaK/781999272613764_1796433337045_1920x1080.jpeg"
+            },
+            {
+              "width": 1200,
+              "height": 675,
+              "path": "https://pbs.floatplane.com/content_thumbnails/P6QUDqyzaK/781999272613764_1796433337045_1200x675.jpeg"
+            }
+          ]
+        },
+        "isAccessible": true,
+        "blogPosts": [
+          "yYNwzmgDXi"
+        ],
+        "timelineSprite": {
+          "width": 4000,
+          "height": 900,
+          "path": "https://pbs.floatplane.com/timeline_sprite/P6QUDqyzaK/326281562460108_1796433668970.jpeg",
+          "childImages": []
+        }
+      }
+    ],
+    "audioAttachments": [],
+    "pictureAttachments": []
+  }
+}
